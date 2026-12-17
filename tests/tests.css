@@ -1,0 +1,4 @@
+body { font: 15px/1.5 system-ui, "Segoe UI", sans-serif; margin: 2rem; }
+.pass { color: #1f7a3d; }
+.fail { color: #b42318; font-weight: 600; white-space: pre-wrap; }
+li { font-family: ui-monospace, Consolas, monospace; font-size: 13px; }
